@@ -59,6 +59,28 @@ AI shift attempt in Computer Mode:
 ---
 ---
 
+### 🚆 Project 3: Fleet Plan Management System
+
+A terminal-based train and wagon management application written in C#. It tracks materials and their weights across a fleet using two-dimensional arrays.
+
+#### 📌 Key Features
+- **Fleet Management:** Add, remove, copy and move trains or wagons.
+- **Material Handling:** Load and unload wagons, combine or split materials, and view their weights.
+- **File Operations:** Load a plan from `fleetPlan.txt` and save changes back to the file.
+- **Console Interface:** Enter commands such as `seeDetails(C1)` to inspect a wagon.
+
+#### 📸 Screenshots
+
+Fleet overview after loading a local sample plan:
+
+![Fleet overview](images/fleet-plan-overview.png)
+
+Material details after running `seeDetails(C1)`:
+
+![Wagon details](images/fleet-plan-details.png)
+
+---
+
 ## Türkçe Sürüm
 
 Bu depo, C# ile geliştirilmiş terminal tabanlı pratik uygulamalarını, algoritma çözümlerini ve üniversite projelerini içermektedir.
@@ -112,6 +134,28 @@ Bilgisayar (AI) modunda yapay zekanın hamle denemesi:
 ---
 ---
 
+### 🚆 Proje 3: Fleet Plan Management System
+
+C# ile geliştirilmiş, tren ve vagon planlarını yöneten terminal uygulamasıdır. Malzemeleri ve ağırlıklarını iki boyutlu dizilerde tutar.
+
+#### 📌 Temel Özellikler
+- **Filo Yönetimi:** Tren ve vagon ekleme, silme, kopyalama ve taşıma.
+- **Malzeme İşlemleri:** Vagonlara yükleme ve boşaltma, malzemeleri birleştirme ve ayırma, ağırlıkları görüntüleme.
+- **Dosya İşlemleri:** `fleetPlan.txt` dosyasından plan yükleme ve değişiklikleri dosyaya kaydetme.
+- **Konsol Arayüzü:** `seeDetails(C1)` gibi komutlarla vagon bilgilerini görüntüleme.
+
+#### 📸 Ekran Görüntüleri
+
+Yerel örnek plan yüklendikten sonra filo görünümü:
+
+![Filo görünümü](images/fleet-plan-overview.png)
+
+`seeDetails(C1)` komutundan sonra malzeme ayrıntıları:
+
+![Vagon ayrıntıları](images/fleet-plan-details.png)
+
+---
+
 ## 💻 How to Run / Nasıl Çalıştırılır?
 
 To compile and run any of the projects locally, navigate to the project directory in your terminal and use the standard .NET CLI commands:
@@ -121,3 +165,9 @@ Projelerden herhangi birini yerel ortamınızda derleyip çalıştırmak için t
 ```bash
 dotnet build
 dotnet run
+```
+
+For Fleet Plan Management System, run the commands from `FleetPlanManagementSystem`. The application creates an empty `fleetPlan.txt` if one is not available. Enter `Y` to load an existing plan and `exit()` to save and quit. The screenshots use a local sample plan.
+
+Fleet Plan Management System için komutları `FleetPlanManagementSystem` klasöründe çalıştırın. Dosya yoksa uygulama boş bir `fleetPlan.txt` oluşturur. Mevcut planı yüklemek için `Y`, kaydedip çıkmak için `exit()` yazın. Görüntüler yerel bir örnek planla alınmıştır.
+
